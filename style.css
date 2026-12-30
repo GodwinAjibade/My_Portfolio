@@ -873,3 +873,26 @@ header {
     grid-column: 1 / -1;
     height: 200px;
 }
+
+.about-image img {
+    width: 280px;
+    height: 280px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+}
+
+.skill-level {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 14px;
+    background: rgba(59, 130, 246, 0.12);
+    color: #60a5fa;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 500;
+}
